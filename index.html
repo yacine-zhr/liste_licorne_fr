@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark-theme">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les licornes françaises</title>
+
+  <!-- Polices -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Orbitron:wght@500&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles34.css" />
+
+  <!-- Scroll smooth + animation -->
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeIn 1s forwards;
+    }
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body id="home-page">
+
+  <header style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1518770660439-4636190af475') no-repeat center/cover; padding: 80px 20px; text-align: center; color: white;">
+    <h1 class="title fade-in">🚀 Les licornes françaises</h1>
+    <p class="intro fade-in"><i>Zehar Yacine, Op Sorithi, Minel Anais et Ghezli Ramy vous souhaitent la bienvenue sur notre site dédié aux licornes françaises, dans le cadre de notre étude de cas pluridisciplinaire.</i></p>
+    <a href="#licornes" class="fade-in" style="display:inline-block;margin-top:30px;padding:12px 25px;background:linear-gradient(135deg,#ff00cc,#3333ff);color:white;border-radius:30px;text-decoration:none;font-weight:bold;">Découvrir les licornes</a>
+    <a href="profil.html" class="fade-in" style="display:inline-block;margin-top:18px;margin-left:10px;padding:10px 22px;background:#fff;color:#4f46e5;border-radius:30px;text-decoration:none;font-weight:bold;border:2px solid #4f46e5;transition:background 0.2s, color 0.2s;">👥 Profil des étudiants</a>
+    <p class="maj fade-in" style="margin-top: 15px;">Mis à jour le 22 mai 2025 à 20H</p>
+
+  </header>
+
+  <!-- A PROPOS -->
+  <section style="background-color: #0f2027; color: white; padding: 60px 20px; text-align: center;">
+    <h2 style="font-family: 'Orbitron', sans-serif; font-size: 2em;">🔍 À propos</h2>
+    <p style="max-width: 700px; margin: 20px auto;">Ce site est une exploration interactive de l'univers des startups françaises valorisées à plus d’un milliard d’euros. Nous analysons leur impact, leur secteur et leur stratégie pour comprendre l'écosystème de l'innovation tricolore.</p>
+    <blockquote style="margin-top: 30px; font-style: italic;">"Les licornes ne sont pas un mythe, elles sont la preuve que l’innovation peut transformer l’économie."</blockquote>
+  </section>
+
+  <!-- TABLE -->
+  <main id="licornes">
+    <section>
+      <h2 style="text-align:center; margin-top: 50px;">🗺️ Cartographie des Licornes Françaises</h2>
+      <div class="table-container fade-in">
+        <table>
+          <thead>
+            <tr>
+              <th>Secteur</th>
+              <th>Start-ups</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Technologie & Logiciels</td><td>Mistral AI, Dataiku, Ivalua, Pigment, Contentsquare, Mirakl, Shift Technology</td></tr>
+            <tr><td>Finance & Fintech</td><td>Pennylane, Younited, Lydia, Qonto, Spendesk</td></tr>
+            <tr><td>E-commerce & Services</td><td>Swile, IAD, Back Market, ManoMano, Ankorstore, Allan, Veepee, Vestiaire Collective</td></tr>
+            <tr><td>Industrie & Robotique</td><td>Exotec</td></tr>
+            <tr><td>Santé & MedTech</td><td>Dental Monitoring, Doctolib</td></tr>
+            <tr><td>Environnement & Énergie</td><td>EcoVadis, NW Groupe, Verkor</td></tr>
+            <tr><td>Médias & Divertissement</td><td>Believe, BlaBlaCar, Sorare, Voodoo</td></tr>
+            <tr><td>Crypto & Sécurité</td><td>Ledger, PayFit</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CHART -->
+    <section style="text-align:center; margin-top: 60px;">
+      <h2>📊 Répartition par secteur</h2>
+      <canvas id="sectorChart" width="300" height="300" style="margin: 0 auto;"></canvas>
+    </section>
+
+    <!-- LIENS -->
+    <section>
+     <h2 class="section-title">🔗 Licornes étudiées</h2>
+<input type="text" id="searchInput" placeholder="Rechercher une startup..." style="padding: 10px; width: 80%; max-width: 400px; margin: 20px auto; display: block; border-radius: 8px; border: none;">
+<div class="links fade-in" id="startupList">
+  <a href="believe.html">Believe</a>
+  <a href="pennylane.html">Pennylane</a>
+  <a href="dataiku.html">Dataiku</a>
+  <a href="dentalmonitoring.html">Dental Monitoring</a>
+  <a href="ecovadis.html">EcoVadis</a>
+  <a href="exotec.html">Exotec</a>
+  <a href="iad.html">IAD</a>
+  <a href="ivalua.html">Ivalua</a>
+  <a href="mistralai.html">Mistral AI</a>
+  <a href="nw-groupe.html">NW Groupe</a>
+  <a href="pigment.html">Pigment</a>
+  <a href="swile.html">Swile</a>
+  <a href="verkor.html">Verkor</a>
+  <a href="younited.html">Younited</a>
+  <a href="allan.html">Allan</a>
+  <a href="ankorstore.html">Ankorstore</a>
+  <a href="backmarket.html">Back Market</a>
+  <a href="blablacar.html">BlaBlaCcar</a>
+  <a href="contentsquare.html">contentsquare</a>
+  <a href="doctolib.html">Doctolib</a>
+  <a href="ledger.html">Ledger</a>
+  <a href="lydia.html">Lydia</a>
+  <a href="manomano.html">ManoMano</a>
+  <a href="mirakl.html">Mirakl</a>
+
+
+  <a href="payfit.html">PayFit</a>
+  <a href="qonto.html">Qonto</a>
+  <a href="chifttec.html">Shift Technology</a>
+  <a href="sorare.html">Sorare</a>
+  <a href="spenddesk.html">Spendesk</a>
+  <a href="veepee.html">Veepee</a>
+  <a href="vestcolectiv.html">Vestiaire Collective </a>
+  <a href="voodoo.html">Voodoo</a>
+
+</div>
+
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="methodologie.html">Méthodologie</a>
+    <a href="bibliographie.html">Bibliographie</a>
+    <p style="margin-top:10px; font-size:0.8em;">© 2025 Projet étudiant — Tous droits réservés</p>
+  </footer>
+
+  <!-- SCRIPT CHART -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    const ctx = document.getElementById('sectorChart').getContext('2d');
+    const chart = new Chart(ctx, {
+      type: 'doughnut',
+      data: {
+        labels: [
+          'Tech/Logiciels',
+          'Fintech',
+          'E-commerce/Services',
+          'Industrie',
+          'Santé',
+          'Énergie/Environnement',
+          'Médias/Divertissement',
+          'Crypto/Sécurité'
+        ],
+        datasets: [{
+          label: 'Licornes par secteur',
+          data: [7, 5, 8, 1, 2, 3, 4, 2], // nombre d'entreprises par secteur (mis à jour)
+          backgroundColor: [
+            '#00FFFF', // Tech
+            '#FF00CC', // Fintech
+            '#00FF66', // E-commerce
+            '#FFA500', // Industrie
+            '#FF3333', // Santé
+            '#3366FF', // Energie
+            '#CCCC00', // Médias
+            '#FF8800'  // Crypto
+          ],
+          borderWidth: 1
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: {
+            position: 'bottom'
+          }
+        }
+      }
+    });
+  </script>
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const input = document.getElementById("searchInput");
+    const links = document.querySelectorAll("#startupList a");
+
+    input.addEventListener("keyup", function () {
+      const filter = input.value.toLowerCase();
+
+      links.forEach(link => {
+        const text = link.textContent.toLowerCase();
+        if (text.includes(filter)) {
+          link.style.display = "inline-block";
+        } else {
+          link.style.display = "none";
+        }
+      });
+    });
+  });
+</script>
+<!-- Ajoute ce script juste avant </body> sur chaque page -->
+
+</body>
+</html>

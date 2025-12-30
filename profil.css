@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Inter:wght@400;700&display=swap');
+
+:root {
+  --main-bg: linear-gradient(135deg, #f7f7fa 0%, #e0e7ff 100%);
+  --main-text: #22223b;
+  --header-bg: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1518770660439-4636190af475') no-repeat center/cover;
+  --header-color: #fff;
+  --card-bg: #fff;
+  --card-border: #4f46e5;
+}
+
+.dark-theme {
+  --main-bg: linear-gradient(135deg, #232946 0%, #181c2f 100%);
+  --main-text: #e0e7ff;
+  --header-bg: linear-gradient(rgba(30,30,60,0.95), rgba(30,30,60,0.95)), url('https://images.unsplash.com/photo-1518770660439-4636190af475') no-repeat center/cover;
+  --header-color: #fff;
+  --card-bg: #232946;
+  --card-border: #ff00cc;
+}
+
+body {
+  background: var(--main-bg) !important;
+  color: var(--main-text) !important;
+  transition: background 0.3s, color 0.3s;
+}
+
+header, .header {
+  background: var(--header-bg) !important;
+  color: var(--header-color) !important;
+  transition: background 0.3s, color 0.3s;
+}
+
+.student-card, .methodo-section {
+  background: var(--card-bg) !important;
+  border-color: var(--card-border) !important;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f7f7fa 0%, #e0e7ff 100%);
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background: linear-gradient(90deg, #4f46e5 60%, #ff00cc 100%);
+    color: #fff;
+    padding: 40px 20px 20px 20px;
+    text-align: center;
+    position: relative;
+    font-family: 'Orbitron', 'Inter', Arial, sans-serif;
+    letter-spacing: 1px;
+}
+
+.header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.3em;
+    font-family: 'Orbitron', 'Inter', Arial, sans-serif;
+    letter-spacing: 2px;
+}
+
+.btn-retour {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 18px;
+    background: #fff;
+    color: #4f46e5;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 700;
+    border: 2px solid #ff00cc;
+    transition: background 0.2s, color 0.2s, border 0.2s;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+.btn-retour:hover {
+    background: #ff00cc;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+.main-content {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.students-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+}
+
+.student-card {
+    background: linear-gradient(135deg, #fff 60%, #e0e7ff 100%);
+    border-radius: 18px;
+    box-shadow: 0 4px 16px rgba(80, 80, 120, 0.10);
+    padding: 28px 24px 20px 24px;
+    width: 260px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 2px solid #4f46e5;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+.student-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 8px 24px rgba(80, 80, 120, 0.18);
+    border-color: #ff00cc;
+}
+
+.student-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 18px;
+    border: 3px solid #4f46e5;
+    background: #e0e7ff;
+    box-shadow: 0 2px 8px rgba(80, 80, 120, 0.10);
+}
+
+.student-card h2 {
+    margin: 0 0 8px 0;
+    font-size: 1.25em;
+    color: #4f46e5;
+    font-family: 'Orbitron', 'Inter', Arial, sans-serif;
+    letter-spacing: 1px;
+}
+
+.student-card p {
+    margin: 0;
+    color: #333399;
+    font-size: 1em;
+    font-family: 'Inter', Arial, sans-serif;
+}
